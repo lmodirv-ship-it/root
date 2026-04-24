@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- TODO: Set the document title to the name of your application -->
+    <title>SOUK-HN</title>
+    <meta name="description" content="منصة تجمع المتاجر والخدمات والتوصيل في مكان واحد">
+    <meta name="author" content="Lovable" />
+
+    <!-- TODO: Update og:title to match your application name -->
+    
+    
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://storage.googleapis.com/gpt-engineer-file-uploads/g9dYUUMiwpd1WQjB2jpPGmqKT172/social-images/social-1773565092576-LOGO_SK.webp">
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Lovable" />
+    <meta name="twitter:image" content="https://storage.googleapis.com/gpt-engineer-file-uploads/g9dYUUMiwpd1WQjB2jpPGmqKT172/social-images/social-1773565092576-LOGO_SK.webp">
+    <meta property="og:title" content="SOUK-HN">
+  <meta name="twitter:title" content="SOUK-HN">
+  <meta property="og:description" content="منصة تجمع المتاجر والخدمات والتوصيل في مكان واحد">
+  <meta name="twitter:description" content="منصة تجمع المتاجر والخدمات والتوصيل في مكان واحد">
+
+  <!-- Google Analytics 4 + Consent Mode v2 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JV1X7TP21Y"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    window.gtag = gtag;
+
+    // Default consent: denied until user interacts (Consent Mode v2)
+    var stored = null;
+    try { stored = JSON.parse(localStorage.getItem('cookie_consent') || 'null'); } catch(e) {}
+    var defaults = {
+      ad_storage: 'denied',
+      ad_user_data: 'denied',
+      ad_personalization: 'denied',
+      analytics_storage: 'denied',
+      functionality_storage: 'granted',
+      security_storage: 'granted',
+      wait_for_update: 500,
+    };
+    gtag('consent', 'default', defaults);
+
+    if (stored && stored.choice) {
+      gtag('consent', 'update', {
+        ad_storage: stored.choice === 'accept' ? 'granted' : 'denied',
+        ad_user_data: stored.choice === 'accept' ? 'granted' : 'denied',
+        ad_personalization: stored.choice === 'accept' ? 'granted' : 'denied',
+        analytics_storage: stored.choice === 'accept' ? 'granted' : 'denied',
+      });
+    }
+
+    gtag('js', new Date());
+    gtag('config', 'G-JV1X7TP21Y', { send_page_view: false });
+    gtag('config', 'G-WNDPZ080Y2');
+  </script>
+</head>
+
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

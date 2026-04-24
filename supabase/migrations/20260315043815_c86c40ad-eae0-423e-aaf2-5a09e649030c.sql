@@ -1,0 +1,1 @@
+ALTER TABLE public.stores ADD COLUMN business_category_id uuid REFERENCES public.business_categories(id) ON DELETE SET NULL;
